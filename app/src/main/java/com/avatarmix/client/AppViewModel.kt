@@ -61,6 +61,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         updateCfg(cfg.copy(modes = modes, strength = 0.3f + Random.nextFloat() * 0.6f))
     }
 
+    @JvmName("setAccentCustom")
     fun setAccent(i: Int) { accent = i; store.accent = i }
 
     fun searchRoblox() {
